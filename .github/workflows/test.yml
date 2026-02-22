@@ -1,0 +1,11 @@
+name: My First GitHub Action
+
+on:
+  push:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 21f1000179@ds.study.iitm.ac.in
+        run: echo "Hello from Windows!"
